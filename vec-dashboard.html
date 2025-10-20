@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>VEC Dashboard — Case Study</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#050507;--accent:#ff3b3b;--muted:#98a0ad}
+body{margin:0;font-family:Inter,system-ui;background:linear-gradient(180deg,#040406,#07060a);color:#e6eef8}
+.container{max-width:1000px;margin:28px auto;padding:18px}
+.header{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.hbrand{display:flex;gap:12px;align-items:center}
+.hbrand .logo{width:46px;height:46px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#ff7b7b);display:flex;align-items:center;justify-content:center;color:#111;font-weight:800}
+a.btn{background:var(--accent);color:#111;padding:10px 12px;border-radius:8px;text-decoration:none;font-weight:700}
+.card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:14px;border-radius:10px;border:1px solid rgba(255,255,255,0.02)}
+.grid{display:grid;grid-template-columns:1fr 320px;gap:16px;margin-top:18px}
+.thumb{height:320px;background:url('vec-dashboard.png') center/cover;border-radius:10px}
+.section h3{margin:0 0 8px 0}
+.kv{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.kv .pill{background:rgba(255,255,255,0.02);padding:8px 10px;border-radius:8px;color:var(--muted);font-weight:700}
+ol{color:var(--muted)}
+.footer{margin-top:18px;color:var(--muted);font-size:13px;text-align:center}
+a.link{color:var(--accent)}
+@media(max-width:900px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <div class="hbrand"><div class="logo">BJ</div><div><div style="font-weight:700">VEC Dashboard — Case Study</div><div style="font-size:13px;color:var(--muted)">College Events Hub (Live demo available)</div></div></div>
+    <div><a class="btn" href="index.html">← Back</a></div>
+  </div>
+
+  <div class="grid">
+    <div>
+      <div class="thumb card" aria-hidden="true"></div>
+
+      <div class="card section">
+        <h3>Project Overview</h3>
+        <p style="color:var(--muted)">VEC Dashboard centralizes event information, registration flows, and recognition to boost student participation and provide a reusable event-management template for the college.</p>
+
+        <h3 style="margin-top:12px">Problem</h3>
+        <p style="color:var(--muted)">Event announcements were scattered across WhatsApp and email. Winners were not consistently recognized — this reduced participation and motivation.</p>
+
+        <h3 style="margin-top:12px">Solution</h3>
+        <ol>
+          <li>Built a responsive web dashboard to list events, enable registrations, and display winners.</li>
+          <li>Added a leaderboard to reward top participants and motivate involvement.</li>
+          <li>Automated notifications using Google Apps Script to reduce manual coordination overhead.</li>
+        </ol>
+
+        <h3 style="margin-top:12px">Role & Contributions</h3>
+        <ul style="color:var(--muted)">
+          <li>Product ideation & requirement gathering (peer interviews)</li>
+          <li>UI/UX wireframing and front-end implementation (HTML/CSS/JS)</li>
+          <li>Backend automation using Google Apps Script; tested & iterated with students</li>
+        </ul>
+
+        <h3 style="margin-top:12px">Impact</h3>
+        <p style="color:var(--muted)">Increased event visibility and engagement; improved recognition for winners; provided a repeatable template for future events.</p>
+
+        <h3 style="margin-top:12px">Tools</h3>
+        <div class="kv">
+          <div class="pill">HTML / CSS / JS</div>
+          <div class="pill">Google Apps Script</div>
+          <div class="pill">GitHub Pages</div>
+        </div>
+      </div>
+    </div>
+
+    <aside>
+      <div class="card">
+        <h3>Quick Stats</h3>
+        <p style="color:var(--muted)">Prototype → Live Demo | Solo implementation | Iterative feedback from 40+ students</p>
+        <div style="margin-top:8px"><strong>Achievement</strong><div style="color:var(--muted);margin-top:6px">Built live demo & deployed on GitHub Pages</div></div>
+        <div style="margin-top:10px"><a class="link" href="https://bragatheeshjbr.github.io/College-events-hub/" target="_blank">Open Live Demo</a></div>
+      </div>
+
+      <div class="card" style="margin-top:12px">
+        <h3>Key Takeaways</h3>
+        <ol style="color:var(--muted)">
+          <li>Recognition drives engagement — leaderboard increased participation.</li>
+          <li>Automating repetitive workflows saves coordinator time.</li>
+          <li>Simple UI and clear CTAs matter for adoption.</li>
+        </ol>
+      </div>
+    </aside>
+  </div>
+
+  <div class="footer">© 2025 • VEC Dashboard — Case Study • Built by Bragatheesh J</div>
+</div>
+</body>
+</html>
